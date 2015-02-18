@@ -7,3 +7,6 @@ go to Terminal in Webstorm and execute the following commands:
 > * npm install
 > * npm update
 
+all finsihed
+> happy coding :-)
+
