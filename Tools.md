@@ -4,9 +4,9 @@
 [download](http://nodejs.org/download/) and install
 
 ### Bower
-install with NPM 
+install with cli
 > npm install -g bower
 
 ### Grunt
-install with NPM 
+install with cli
 > npm install -g grunt-cli
