@@ -1,1 +1,1 @@
-Socobo-Frontend
+Socobo-Frontend - Frontend Project for Socobo
