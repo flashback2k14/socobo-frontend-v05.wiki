@@ -1,4 +1,4 @@
-Welcome to the socobo-frontend wiki!
+### table of contents
 
 1. [IDE](../wiki/IDE)
 2. [Tools](../wiki/Tools)
