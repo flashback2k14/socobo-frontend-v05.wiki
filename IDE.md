@@ -1,4 +1,2 @@
-## recommended:
-
-### Intellij Webstorm 9
+### recommended: Intellij Webstorm 9
 [download](https://www.jetbrains.com/webstorm/) and install
